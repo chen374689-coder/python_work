@@ -1,0 +1,22 @@
+# Python 虚拟环境与缓存
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter 缓存
+.ipynb_checkpoints/
+
+# 编辑器本地配置
+.vscode/
+
+# 数据集与训练日志（运行代码可自动重新生成）
+data/
+runs/
+
+# 作业 5 split 生成的临时切片文件
+hw05_data/x??
+hw05_data/part-*
+
+# 非课程相关文件（如需上传可删除以下两行）
+Chairhax-Lua/
+Chairhax-Lua-lua.zip

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "backend": "native",
+  "rasterEngine": "pdfium",
+  "source": "saved",
+  "inputPath": "D:\\下载\\EXP02.pdf",
+  "sourceSha256": "29b13a6022785f7ce142904c4c72b444f5524a7ed486a09ad90bf98663717639",
+  "dpi": 144,
+  "pageCount": 4,
+  "images": [
+    {
+      "index": 1,
+      "page": 1,
+      "path": "E:\\python实验课\\exp02_render\\page-0001.png",
+      "width": 1192,
+      "height": 1684,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 794.5333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 314518
+    },
+    {
+      "index": 2,
+      "page": 2,
+      "path": "E:\\python实验课\\exp02_render\\page-0002.png",
+      "width": 1192,
+      "height": 1684,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 794.5333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 376801
+    },
+    {
+      "index": 3,
+      "page": 3,
+      "path": "E:\\python实验课\\exp02_render\\page-0003.png",
+      "width": 1192,
+      "height": 1684,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 794.5333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 390846
+    },
+    {
+      "index": 4,
+      "page": 4,
+      "path": "E:\\python实验课\\exp02_render\\page-0004.png",
+      "width": 1192,
+      "height": 1684,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 794.5333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 54990
+    }
+  ],
+  "missingFonts": []
+}
